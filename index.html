@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UX/UI Yönetici Adayları – Kısa Liste</title>
+<style>
+:root{--bg:#f4f6f9;--card:#fff;--tx:#1b2430;--mu:#667085;--bd:#e3e7ee;--ac:#2f5bea;--acx:#fff;--chip:#eef2ff;--chipx:#2f4bb8;--dis:#eef0f4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161c;--card:#1b212a;--tx:#e8ecf2;--mu:#98a2b3;--bd:#2b3340;--ac:#6f8cff;--acx:#0f1420;--chip:#252d45;--chipx:#b8c5ff;--dis:#232a35}}
+:root[data-theme="dark"]{--bg:#12161c;--card:#1b212a;--tx:#e8ecf2;--mu:#98a2b3;--bd:#2b3340;--ac:#6f8cff;--acx:#0f1420;--chip:#252d45;--chipx:#b8c5ff;--dis:#232a35}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:22px 18px 6px;max-width:1200px;margin:0 auto}
+h1{font-size:22px;margin:0 0 4px}
+header p{margin:0;color:var(--mu);font-size:13px}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;padding:16px 18px 32px;max-width:1200px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.top h2{font-size:18px;margin:0}
+.badge{font-weight:700;font-size:13px;background:var(--chip);color:var(--chipx);border-radius:8px;padding:3px 9px;white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{background:var(--chip);color:var(--chipx);border-radius:999px;padding:4px 11px;font-size:13px}
+.chip b{font-weight:700}
+dl{margin:0;display:grid;gap:8px}
+dt{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--mu)}
+dd{margin:0}
+.cta{display:flex;gap:8px;flex-wrap:wrap}
+.btn{flex:1;min-width:110px;text-align:center;text-decoration:none;font-weight:600;font-size:14px;padding:9px 12px;border-radius:10px;background:var(--ac);color:var(--acx)}
+.btn.off{background:var(--dis);color:var(--mu);pointer-events:none}
+.pw{font-size:12px;color:var(--mu);margin-top:-6px}
+details{border-top:1px solid var(--bd);padding-top:10px}
+summary{cursor:pointer;font-weight:600;font-size:14px}
+details h3{font-size:12px;margin:10px 0 4px;color:var(--mu);text-transform:uppercase;letter-spacing:.04em}
+details ul{margin:0;padding-left:18px;font-size:13.5px}
+label{font-size:12px;font-weight:600;color:var(--mu);text-transform:uppercase;letter-spacing:.04em}
+textarea{width:100%;min-height:72px;margin-top:4px;resize:vertical;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:8px 10px;font:inherit;font-size:13.5px}
+[hidden]{display:none!important}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.seg{display:inline-flex;border:1px solid var(--bd);border-radius:10px;overflow:hidden;background:var(--card);flex:none}
+.seg button{border:0;background:transparent;color:var(--mu);font:inherit;font-size:14px;font-weight:600;padding:8px 14px;cursor:pointer}
+.seg button.on{background:var(--ac);color:var(--acx)}
+#tbl{max-width:1200px;margin:0 auto;padding:16px 18px 32px}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--bd);border-radius:14px}
+table{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--bd);vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--mu);background:var(--bg)}
+tbody tr:last-child td{border-bottom:0}
+td a{color:var(--ac);font-weight:600;text-decoration:none}
+.mu{color:var(--mu)}
+.sb{background:none;border:0;padding:0;font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit;cursor:pointer}
+.ar{margin-left:4px;opacity:.7}
+.nl{display:flex;flex-direction:column;gap:2px;margin-top:4px;font-size:13px}
+.tl{margin:0;padding-left:16px}
+.tl li{margin:0 0 3px}
+.xbtn{margin-top:4px;background:none;border:0;color:var(--ac);font:inherit;font-size:13px;font-weight:600;padding:0;cursor:pointer}
+.more-btn{display:block;margin:14px auto 0;background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:9px 18px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+</style>
+</head>
+<body>
+<header><div><h1>UX/UI Yönetici Adayları – Kısa Liste</h1><p>12 aday · yaş, doğum yılından hesaplandı</p></div><div class="seg" role="group" aria-label="Görünüm"><button id="vc" class="on" type="button">Kart</button><button id="vl" type="button">Liste</button></div></header>
+<main id="list"></main>
+<section id="tbl" hidden></section>
+<script>
+var C=[
+{n:"Çağla Yılankaya",y:33,s:"160k",r:"",w:"Migros One – Product Design Lead (güncel)",l:"Yıldız Teknik – Interactive Media Design",p:"https://caglayilankaya.myportfolio.com/",li:"https://www.linkedin.com/in/%C3%A7a%C4%9Fla-y%C4%B1lankaya-7436044a/",
+ed:["Yıldız Teknik – Interactive Media Design (BA, 2011–2016)"],
+ex:["Migros One – Product Design Lead (0.5 yıldır)","DenizBank – Digital Experience and Service Design Manager (2 yıl)","iyzico – Sr. Product Des. (1.8 yıl)","Fuudy.co – UX/UI Manager (0.4 yıl)","Paraşüt – Sr. Product Des. (2 yıl)","Metglobal – User Experience Des. (1.8 yıl)","Modiki – Digital Art Director (3.2 yıl)"],
+no:""},
+{n:"Uğur Anlak",y:38,s:"240k",r:"",w:"Self-employed – Independent Design Engineer & Educator (güncel)",l:"Beykent – Görsel İletişim Tasarımı",p:"https://uguranlak.com/",li:"https://www.linkedin.com/in/uguranlak/",
+ed:["Marmara – Görsel İletişim ve Dijital Medya (Tezsiz Yüksek Lisans, 2026–2027, devam ediyor)","Beykent – Görsel İletişim Tasarımı (Lisans, 2021–2024)"],
+ex:["Self-employed – Independent Design Engineer & Educator (0.8 yıldır)","MobileOcean – Lead UI/UX Des., sözleşmeli (0.4 yıl)","BilgeAdam Teknoloji – Lead UX/UI Des. (0.5 yıl)","RoofStacks – Lead UX/UI Des. (2.6 yıl)","GoArt Worlds (RoofStacks aracılığıyla) – Lead UX/UI Des. (2.2 yıl)","Userspots – UI/UX Instructor, freelance (1.8 yıl)","VLMedia – Sr. UX/UI Des. (1.1 yıl)","Dijital Sahne – Lead UX/UI Des. (1.6 yıl)","SMARTOVER – Sr. UX/UI Des. (1 yıl)","Mobiyol – Sr. UX/UI Des. (0.8 yıl)","Performans İletişim ve Teknoloji – UI/UX Des. (1.3 yıl)","JVR Edu – UI/UX Des. (1.1 yıl)","Sorsware – UI/UX Des. (2.8 yıl)"],
+no:"\n"},
+{n:"Belis Su Alper",y:33,s:"160k",r:"",w:"Logo Yazılım – UX Design Ex. (Ağu 2026’da bitti)",l:"İstanbul Teknik – Industrial Product Design",p:"https://belissualper.wixsite.com/belissualper",li:"https://www.linkedin.com/in/belissualper/",
+ed:["İstanbul Teknik – Industrial Product Design (BSc, 2011–2016)"],
+ex:["Logo Yazılım – UX Design Ex. (0.8 yıl)","Turkcell – Product Design Lead (3.4 yıl)","I-AM Istanbul – Sr. User Experience Des. (0.8 yıl)","Beymen – UX Design Lead (1.4 yıl)","Userspots – UX Team Lead (2.8 yıl)"],
+no:""},
+{n:"Dina Akçay",y:"—",s:"200k",r:"",w:"Commencis – Lead UI Des. (güncel)",l:"Uludağ – Chemistry",p:"",li:"https://www.linkedin.com/in/dnakcy/",
+ed:["Uludağ – Chemistry"],
+ex:["Commencis – Lead UI Des. (3.6 yıldır)","BilimFili – Sr. UX | UI Des. (9.9 yıl)","Genetik İstanbul – Sr. UI | UX Des. (2.3 yıl)","iPOS – UI Des. (süre belirtilmemiş)"],
+no:""},
+{n:"Anıl Emmiler",y:35,s:"220k",r:"",w:"Akbank – Sr. User Interface Des. (güncel)",l:"Yıldız Teknik – Interactive Media Design",p:"",li:"https://www.linkedin.com/in/anilemmiler/",
+ed:["Bahçeşehir – Game Design (Yüksek Lisans, 2023–2024)","Yıldız Teknik – Interactive Media Design (Lisans, 2012–2017)"],
+ex:["Akbank – Sr. User Interface Des. (3.9 yıldır)","Getir – Sr. User Interface Des. (0.8 yıl)","Odeabank – UI/UX Des. (0.4 yıl)","Akbank – User Interface Des. (2.5 yıl)","Agency Look – User Interface Des. (0.7 yıl)","Userspots – UI/UX Des. (0.6 yıl)"],
+no:""},
+{n:"Fatih Karakış",y:44,s:"180k",r:"",w:"MagiClick Digital – Design Lead (Eyl 2026’da bitti)",l:"Dokuz Eylül – Graphic Design",p:"https://fatihkarakis.myportfolio.com/",li:"https://www.linkedin.com/in/fatihkarakis/",pw:"2026portfolio",
+ed:["Dokuz Eylül – Graphic Design (Lisans, 2002–2007)"],
+ex:["MagiClick Digital – Design Lead (17 yıl)"],
+no:""},
+{n:"Hüdaverdi Ural",y:32,s:"140k",r:"",w:"Interesting Engineering – UX/UI Des. (güncel)",l:"İstanbul Teknik – Textile Sciences and Engineering",p:"https://hudaverdiural.com/tr/",li:"https://www.linkedin.com/in/hudaverdiural/",
+ed:["İstanbul Teknik – Textile Sciences and Engineering (Lisans, 2014–2019)"],
+ex:["Interesting Engineering – UX/UI Des. (1.5 yıldır)","Noyatech – Product Des. (4.3 yıl)","MUDO – Product Des. – Senior Project, part-time (1.1 yıl)"],
+no:""},
+{n:"Suude Nur Yıldız",y:30,s:"150k",r:"",w:"Garanti BBVA Teknoloji – Ex. UX Des. (güncel)",l:"Kadir Has – Visual Communication Design",p:"",li:"https://www.linkedin.com/in/suude-nur-y%C4%B1ld%C4%B1z-73b162403/",
+ed:["Kadir Has – Visual Communication Design (Lisans, 2014–2019)"],
+ex:["Garanti BBVA Teknoloji – Ex. UX Des. (5.3 yıldır)","Softtech – Product Des. (1.2 yıl)","Fol – Product Des. (1.1 yıl)"],
+no:""},
+{n:"Yasin Başkurt",y:34,s:"220k",r:"",w:"ColendiBank – UI Design Manager (güncel)",l:"Kocaeli – Advertising",p:"https://www.behance.net/baskurtyasin",li:"https://www.linkedin.com/in/yasinbaskurt/",
+ed:["Kocaeli – Advertising (İletişim Fakültesi, 2012–2016)"],
+ex:["ColendiBank – UI Design Manager (0.5 yıldır)","Commencis – Staff User Interface Des. (4.7 yıl)","adesso Turkey – UI & Motion Graphic Des. (3.1 yıl)","Elroy – UI Des. (0.8 yıl)"],
+no:"\n"},
+{n:"Abdullah Aydeniz",y:29,s:"250k",r:"",w:"Getir – Staff Product Des. (güncel)",l:"Selçuk – Halkla İlişkiler ve Tanıtım",p:"https://abdullahaydeniz.com/",li:"https://www.linkedin.com/in/abdullah-aydeniz-505b45138/",
+ed:["Selçuk – Halkla İlişkiler ve Tanıtım (Lisans, 2015–2019)"],
+ex:["Getir – Staff Product Des. (2.8 yıldır)","Gözen Digital Aviation – Sr. Product Des. (2.5 yıl)","iOkul Eğitim Teknolojileri – Product Des. (1.5 yıl)","Anonimya – Product Des. (6 yıl)"],
+no:"\n"},
+{n:"Ege Uz",y:31,s:"200k",r:"",w:"Freelance / Stealth AI Startup – Founding Des. (Eyl 2026’da bitti)",l:"Koç – Media and Visual Arts",p:"https://egeuz.co/",li:"https://www.linkedin.com/in/ege-uz-81a603227/",
+ed:["Parsons School of Design – Design and Technology (MFA, 2019–2021)","Koç – Media and Visual Arts (BA, 2014–2018)"],
+ex:["Freelance – Web Designer and Developer (9.3 yıldır)","Stealth AI Startup – Founding Des. (1.8 yıl)","The New York Times – Digital News Design Fellowship (1 yıl)"],
+no:""},
+{n:"Sezer Yıldırım",y:30,s:"195k",r:"",w:"Mobiliz Bilgi ve İletişim Teknolojileri A.Ş. – Sr. Product Des. (güncel)",l:"Okan – İnşaat*",p:"https://sezer.website/",li:"https://www.linkedin.com/in/hsezeryildirim/",
+ed:["Colorado Boulder – Artificial Intelligence (MS, 2026–devam ediyor)","*Lisans bilgisi LinkedIn’de yok, senin notundan: Okan – İnşaat"],
+ex:["Mobiliz Bilgi ve İletişim Teknolojileri A.Ş. – Sr. Product Des. (2.3 yıldır)","AHL Pay – User Experience Lead, sözleşmeli (0.5 yıl)","Doktorsitesi.com – Sr. Product Des. (1 yıl)","Doram Creative Agency – Product Des. (3 yıl)"],
+no:""}
+];
+var h="";
+C.forEach(function(c,i){
+ var btn=function(u,t){return u?'<a class="btn" href="'+u+'" target="_blank" rel="noopener">'+t+'</a>':'<span class="btn off">'+t+' yok</span>'};
+ h+='<article class="card"><div class="top"><h2>'+c.n+'</h2>'+'</div>'
+ +'<div class="chips"><span class="chip">Yaş <b>'+c.y+'</b></span><span class="chip">Maaş beklentisi <b>'+c.s+'</b></span></div>'
+ +'<dl><div><dt>Son çalıştığı yer</dt><dd>'+c.w+'</dd></div><div><dt>Lisans</dt><dd>'+c.l+'</dd></div></dl>'
+ +'<div class="cta">'+btn(c.p,"Portfolyo")+btn(c.li,"LinkedIn")+'</div>'+(c.pw?'<div class="pw">Portfolyo şifresi: '+c.pw+'</div>':'')
+ +'<details><summary>Okul &amp; Tecrübe</summary><h3>Okul</h3><ul>'+c.ed.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><h3>Tecrübe</h3><ul>'+c.ex.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul></details>'
+ +'</article>';
+});
+document.getElementById("list").innerHTML=h;
+var T='<div class="tw"><table><thead><tr><th>Ad-Soyad</th><th><button class="sb" data-k="y" type="button">Yaş<span class="ar">↕</span></button></th><th><button class="sb" data-k="s" type="button">Maaş beklentisi<span class="ar">↕</span></button></th><th>Tecrübe</th><th>Eğitim</th></tr></thead><tbody>';
+C.forEach(function(c,i){
+ var lk='<a href="'+c.li+'" target="_blank" rel="noopener">LinkedIn</a>'+(c.p?'<a href="'+c.p+'" target="_blank" rel="noopener">Portfolyo</a>':'');
+ var xs=c.ex.map(function(x,j){return '<li'+(j>=2?' class="xm" hidden':'')+'>'+x+'</li>'}).join('');
+ var xb=c.ex.length>2?'<button class="xbtn" type="button" data-n="'+(c.ex.length-2)+'">Daha fazla göster ('+(c.ex.length-2)+')</button>':'';
+ T+='<tr data-y="'+(typeof c.y==="number"?c.y:"")+'" data-s="'+parseInt(c.s,10)+'"><td><b>'+c.n+'</b><div class="nl">'+lk+'</div></td><td>'+c.y+'</td><td>'+c.s+'</td><td><ul class="tl">'+xs+'</ul>'+xb+'</td><td><ul class="tl">'+c.ed.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul></td></tr>';
+});
+T+='</tbody></table></div>';
+var tb=document.getElementById("tbl"),L=document.getElementById("list"),vc=document.getElementById("vc"),vl=document.getElementById("vl"),open=false;
+tb.innerHTML=T;
+var dir={};
+tb.querySelectorAll(".sb").forEach(function(b){b.addEventListener("click",function(){
+ var k=b.dataset.k,asc=dir[k]!=="a";dir={};dir[k]=asc?"a":"d";
+ var body=tb.querySelector("tbody"),rows=Array.prototype.slice.call(body.rows);
+ rows.sort(function(a,z){var x=parseFloat(a.dataset[k]),w=parseFloat(z.dataset[k]),nx=isNaN(x),nw=isNaN(w);if(nx&&nw)return 0;if(nx)return 1;if(nw)return -1;return asc?x-w:w-x});
+ rows.forEach(function(r){body.appendChild(r)});
+ tb.querySelectorAll(".ar").forEach(function(s){s.textContent="↕"});
+ b.querySelector(".ar").textContent=asc?"↑":"↓";
+})});
+tb.querySelectorAll(".xbtn").forEach(function(b){b.addEventListener("click",function(){var o=b.dataset.o!=="1";b.dataset.o=o?"1":"0";b.parentNode.querySelectorAll("li.xm").forEach(function(l){l.hidden=!o});b.textContent=o?"Daha az göster":"Daha fazla göster ("+b.dataset.n+")"})});
+function show(t){L.hidden=(t==="l");tb.hidden=(t!=="l");vc.classList.toggle("on",t!=="l");vl.classList.toggle("on",t==="l")}
+vc.addEventListener("click",function(){show("c")});
+vl.addEventListener("click",function(){show("l")});
+</script>
+</body>
+</html>
